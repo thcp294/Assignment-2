@@ -1,0 +1,20 @@
+  Assignment module 2 : Installation and Maintenance of Hardware and Its
+
+			  Section 1: Multiple Choice
+
+
+	1. Which of the following precautions should be taken before working on computer hardware?
+   
+        ans:-b) Wear an anti-static wrist strap to prevent damage from electrostatic discharge.
+
+	2. What is the purpose of thermal paste during CPU installation? 
+	
+	ans:c) To improve thermal conductivity between the CPU and the heat sink.
+
+	3.Which tool is used to measure the output voltage of a power supply unit (PSU)? 
+
+	ans:a) Multimeter
+
+	4. Which component is responsible for storing BIOS settings, such as date and time, even when the computer is powered off?
+
+	ans:-a) CMOS battery 
